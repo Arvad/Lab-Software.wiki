@@ -17,7 +17,7 @@ This means if the original software is stopped, or no longer set to switched mod
 The wavemeterwidget is started by launching python, or by calling `python wavemeterwidget.py` from a terminal.
 
 The first time you start the widget, or if no settings file exists, the program will look like this:
-[/Wiki/Images/Wavemeter/First%20launch.png]
+[[/Wiki/Images/Wavemeter/First%20launch.png]]
 The buttons on the right are pretty self explanatory:
 - `Start`: Starts the polling of data
 - `Stop`: Stops the polling of data and updating of the PID control signal. The last value will be held
