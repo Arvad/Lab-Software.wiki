@@ -71,7 +71,7 @@ The big button indicates if the PID regulation is active or not. When turned off
 The PID controls are straight forward:
 - `Target Value`, `P`, `I`, `D` are self explanatory settings. The PID control in the straightforward discrete way:
 
-<img align="center" src="http://mathurl.com/jlqaboc.png">
+<img align="center" src="http://mathurl.com/hvbokz2.png">
 
 Where the time constant is pulled into the `P`,`I` and `D` constants. This of course means the values should change if different exposure times are set (as this changes the update rate, and hence the time constants). But as the system is normally not very picky, the values can normally be set to be useable over a range of exposure times (8-50 ms).
 - `Output` designates the output channel of the DDS board. To avoid confusion it is recommended (but not necessary) that the output channel corresponds to the wavemeter channel number.
