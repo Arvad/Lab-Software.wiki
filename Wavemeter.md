@@ -29,7 +29,7 @@ The buttons on the right are pretty self explanatory:
 The middle text field is for displaying warnings and the leftmost space is occupied with the channel readings.
 
 ## Readings panel
-<img align="right" src="https://github.com/Arvad/Lab-Software/blob/master/Wiki/Images/Wavemeter/Readings%20Sidebar.png" height="400" width="400">
+<img align="right" src="https://github.com/Arvad/Lab-Software/blob/master/Wiki/Images/Wavemeter/Readings%20Sidebar.png" height="300" width="300">
 The channel readings window can undocked, moved around and resized on will, making it easy to get large visible numbers.
 The toolbar is used to choose what channels to display readings from.
 Each channel displays the following information:
@@ -39,7 +39,7 @@ Each channel displays the following information:
 - The amplitude of the signal - the two percentage values display the amplitude of the signal on the wavemeter on exposure 1 and 2 respectively. By doubleclicking a bar graph appears, which can be used to tune fiber coupling to the wavemeter from afar.
 
 ## Graph panel
-<img align="right" src="https://github.com/Arvad/Lab-Software/blob/master/Wiki/Images/Wavemeter/Main%20Window.png" height="500" width="340">
+<img align="right" src="https://github.com/Arvad/Lab-Software/blob/master/Wiki/Images/Wavemeter/Main%20Window.png" height="400" width="272">
 The Main window contains the graphing section, which is filled with graphs when they are selected from the settings (see more below).
 Each channel can display a frequency graph, a regulation signal graph, both and none. This is all configurable from the config window.
 Each channel is divided by a splitter, which allows individual control of the height of each channels graphs. They automatically span the entire width, and the relative size of the frequency graph and the signal graph for each individual channel cannot be adjusted.
@@ -54,7 +54,7 @@ The resolution is determined by the plot update rate found in the config window.
 ## Config window
 When the config button is pressed, a window appears. This window contains all the configurations of the widget, and contains two tabs. One for the general plotting and monitoring, and one for the regulation
 ### General settings
-<img align="right" src="https://github.com/Arvad/Lab-Software/blob/master/Wiki/Images/Wavemeter/Settings%20General.png" height="600" width="400">
+<img align="right" src="https://github.com/Arvad/Lab-Software/blob/master/Wiki/Images/Wavemeter/Settings%20General.png" height="300" width="200">
 The general settings tab contains plot and logging options.
 - `Update speed` specifies the rate at which the wavemeter is polled for data. This affects the update rate of the readings.
 - `Plot speed` specifies the rate at which data is plotted. The data plotted is the maximum and minimum data from all the updates between two plotting moments.
@@ -77,9 +77,9 @@ Where the time constant is pulled into the `P`,`I` and `D` constants. This of co
 - `Output` designates the output channel of the DDS board. To avoid confusion it is recommended (but not necessary) that the output channel corresponds to the wavemeter channel number.
 - `Sensitivity` The sensitivity indicates how the conversion factor between the error signal in frequency, and the regulation signal in volts.
 - `Polarity` - the polarity specifies if the output voltage should be multiplied by 1 or -1 for `pos` and `neg` respectively. This depends on the electronic circuit on the recieving side of the regulation signal.
-
+- `Step limit` The step limit is used in combination with the sensitivity to limit large changes in the output regulation signal, to prevet glitches from throwing the laser off frequency. OBS CURRENTLY NOT WORKING
 # Warnings
-<img align="right" src="https://github.com/Arvad/Lab-Software/blob/master/Wiki/Images/Wavemeter/Warning%20Main%20Window.png" height="400" width="400">
+<img align="right" src="https://github.com/Arvad/Lab-Software/blob/master/Wiki/Images/Wavemeter/Warning%20Main%20Window.png" height="300" width="300">
 If limits are activated, warnings will  be displayed if the signals go beyond the limits.
 When a warning goes off, a warning message will be written into the log window, the graph will turn red and the readings will turn red.
 To reset the warning, press the `Reset Warning` button.
