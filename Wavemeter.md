@@ -78,6 +78,7 @@ Where the time constant is pulled into the `P`,`I` and `D` constants. This of co
 - `Sensitivity` The sensitivity indicates how the conversion factor between the error signal in frequency, and the regulation signal in volts.
 - `Polarity` - the polarity specifies if the output voltage should be multiplied by 1 or -1 for `pos` and `neg` respectively. This depends on the electronic circuit on the recieving side of the regulation signal.
 - `Step limit` The step limit is used in combination with the sensitivity to limit large changes in the output regulation signal, to prevet glitches from throwing the laser off frequency. OBS CURRENTLY NOT WORKING
+
 # Warnings
 <img align="right" src="https://github.com/Arvad/Lab-Software/blob/master/Wiki/Images/Wavemeter/Warning%20Main%20Window.png" height="300" width="300">
 If limits are activated, warnings will  be displayed if the signals go beyond the limits.
